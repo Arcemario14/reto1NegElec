@@ -1,0 +1,906 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="PIL Andina Bolivia — Nutrición pura que acompaña cada mañana. Leche natural, yogures, Chicolac, Pura Vida, mantequilla y quesos para todas las familias bolivianas."
+  />
+  <meta name="theme-color" content="#00338D" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="PIL Andina Bolivia | Nutrición pura que acompaña cada mañana" />
+  <meta
+    property="og:description"
+    content="Leche fresca boliviana, yogures, Chicolac, Pura Vida, mantequilla y quesos para todas las familias bolivianas."
+  />
+  <meta property="og:image" content="img/hero-desayuno.jpeg" />
+  <link rel="icon" type="image/png" href="img/logo-pil.png" />
+  <title>PIL Andina Bolivia | Nutrición pura que acompaña cada mañana</title>
+
+  <!-- Google Fonts: Poppins (600, 700, 800) & Open Sans (400, 600) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Poppins:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Hoja de estilos principal -->
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Enlace de accesibilidad para saltar al contenido -->
+  <a class="skip-link" href="#inicio">Saltar al contenido principal</a>
+
+  <!-- =========================================================
+       1. STICKY HEADER + SCROLLSPY NAV
+       ========================================================= -->
+  <header class="site-header" id="siteHeader" role="banner">
+    <div class="container header-inner">
+      <!-- Logo PIL Andina -->
+      <a href="#inicio" class="brand-logo" aria-label="PIL Andina Bolivia - Ir al inicio">
+        <img
+          src="img/logo-pil.png"
+          alt="Logo PIL Andina"
+          class="brand-mark brand-mark--img"
+          width="44"
+          height="44"
+        />
+        <div class="brand-text">
+          <span class="brand-name">PIL <strong>Andina</strong></span>
+          <span class="brand-tagline">Bolivia</span>
+        </div>
+      </a>
+
+      <!-- Navegación principal (Desktop) con Scrollspy -->
+      <nav class="primary-nav" aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="#inicio" class="nav-link is-active" data-section="inicio">Inicio</a></li>
+          <li><a href="#productos" class="nav-link" data-section="productos">Productos</a></li>
+          <li><a href="#nosotros" class="nav-link" data-section="nosotros">Nosotros</a></li>
+          <li><a href="#nutricion" class="nav-link" data-section="nutricion">Nutrición</a></li>
+          <li><a href="#contacto" class="nav-link" data-section="contacto">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <!-- Acciones del header -->
+      <div class="header-actions">
+        <a href="#productos" class="btn btn-primary btn-header">
+          <span>Ver Productos</span>
+          <i data-lucide="arrow-right" aria-hidden="true"></i>
+        </a>
+
+        <!-- Botón Hamburguesa para Tablet/Móvil -->
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Abrir menú de navegación"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
+        >
+          <span class="hamburger-lines" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Overlay de menú móvil a pantalla completa -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Menú móvil">
+    <div class="mobile-menu-inner">
+      <div class="mobile-menu-header">
+        <a href="#inicio" class="brand-logo brand-logo--light mobile-nav-link">
+          <img
+            src="img/logo-pil.png"
+            alt="Logo PIL Andina"
+            class="brand-mark brand-mark--img"
+            width="40"
+            height="40"
+          />
+          <div class="brand-text">
+            <span class="brand-name">PIL <strong>Andina</strong></span>
+            <span class="brand-tagline">Bolivia</span>
+          </div>
+        </a>
+
+        <button
+          type="button"
+          class="menu-close"
+          id="menuClose"
+          aria-label="Cerrar menú de navegación"
+        >
+          <i data-lucide="x" aria-hidden="true"></i>
+        </button>
+      </div>
+
+      <nav class="mobile-nav" aria-label="Navegación móvil">
+        <ul class="mobile-nav-list">
+          <li class="mobile-nav-item"><a href="#inicio" class="mobile-nav-link" data-section="inicio">Inicio</a></li>
+          <li class="mobile-nav-item"><a href="#productos" class="mobile-nav-link" data-section="productos">Productos</a></li>
+          <li class="mobile-nav-item"><a href="#nosotros" class="mobile-nav-link" data-section="nosotros">Nosotros</a></li>
+          <li class="mobile-nav-item"><a href="#nutricion" class="mobile-nav-link" data-section="nutricion">Nutrición</a></li>
+          <li class="mobile-nav-item"><a href="#contacto" class="mobile-nav-link" data-section="contacto">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <div class="mobile-menu-footer">
+        <a href="#productos" class="btn btn-primary btn-full mobile-nav-link">
+          <span>Ver Productos</span>
+          <i data-lucide="arrow-right" aria-hidden="true"></i>
+        </a>
+        <p class="mobile-menu-note">Nutrición y calidad certificada en los 9 departamentos de Bolivia.</p>
+      </div>
+    </div>
+  </div>
+
+  <main id="mainContent">
+    <!-- =========================================================
+         2. SPLIT-SCREEN HERO (#inicio) — ABOVE THE FOLD
+         ========================================================= -->
+    <section class="hero-section" id="inicio" aria-labelledby="heroTitle">
+      <div class="hero-bg-glow" aria-hidden="true"></div>
+      <div class="container">
+        <div class="grid-12 hero-grid">
+          <!-- Columna izquierda: Propuesta de valor + CTAs + Prueba Social -->
+          <div class="hero-content">
+            <div class="eyebrow-badge">
+              <i data-lucide="sparkles" aria-hidden="true"></i>
+              <span>Alimentos y lácteos líderes en Bolivia</span>
+            </div>
+
+            <!-- Titular de 6 palabras con estructura para Text Reveal palabra por palabra -->
+            <h1 class="hero-title" id="heroTitle">
+              <span class="word-mask"><span class="word">Nutrición</span></span>
+              <span class="word-mask"><span class="word">pura</span></span>
+              <span class="word-mask"><span class="word">que</span></span>
+              <span class="word-mask"><span class="word">acompaña</span></span>
+              <span class="word-mask"><span class="word text-accent">cada</span></span>
+              <span class="word-mask"><span class="word text-accent">mañana</span></span>
+            </h1>
+
+            <p class="hero-subtitle">
+              Leche fresca boliviana, yogures y bebidas pensadas para el bienestar de toda tu familia.
+            </p>
+
+            <!-- 1 botón primario rojo + 1 enlace secundario -->
+            <div class="hero-cta-group">
+              <a href="#productos" class="btn btn-primary btn-lg">
+                <span>Explorar catálogo</span>
+                <i data-lucide="arrow-right" aria-hidden="true"></i>
+              </a>
+              <a href="#nosotros" class="btn btn-ghost">
+                <span>Conoce nuestra historia</span>
+                <i data-lucide="play-circle" aria-hidden="true"></i>
+              </a>
+            </div>
+
+            <!-- Avatar Stack + Insignia de prueba social -->
+            <div class="social-proof" aria-label="Más de 2 millones de familias en Bolivia eligen PIL Andina">
+              <div class="avatar-stack" aria-hidden="true">
+                <img
+                  src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=120&q=80"
+                  alt=""
+                  width="40"
+                  height="40"
+                  loading="eager"
+                />
+                <img
+                  src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&q=80"
+                  alt=""
+                  width="40"
+                  height="40"
+                  loading="eager"
+                />
+                <img
+                  src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=120&q=80"
+                  alt=""
+                  width="40"
+                  height="40"
+                  loading="eager"
+                />
+                <img
+                  src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=80"
+                  alt=""
+                  width="40"
+                  height="40"
+                  loading="eager"
+                />
+              </div>
+              <div class="social-proof-copy">
+                <span class="social-proof-badge">+2M de familias en Bolivia</span>
+                <span class="social-proof-meta">Presentes cada día en hogares de todo el país</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Columna derecha: Composición visual + 2 tarjetas Glassmorphism -->
+          <div class="hero-visual">
+            <div class="hero-media-frame">
+              <img
+                src="img/hero-desayuno.jpeg"
+                alt="Vaso de leche fresca y desayuno familiar saludable de PIL Andina"
+                class="hero-image"
+                width="640"
+                height="560"
+                loading="eager"
+              />
+              <div class="hero-image-overlay" aria-hidden="true"></div>
+
+              <!-- Tarjeta flotante Glassmorphism 1 -->
+              <div class="glass-card hero-float-card hero-float-card--top">
+                <div class="glass-icon">
+                  <i data-lucide="milk" aria-hidden="true"></i>
+                </div>
+                <div class="glass-copy">
+                  <strong>100% Leche Boliviana</strong>
+                  <span>Acopio diario en cuencas locales</span>
+                </div>
+              </div>
+
+              <!-- Tarjeta flotante Glassmorphism 2 -->
+              <div class="glass-card hero-float-card hero-float-card--bottom">
+                <div class="glass-icon glass-icon--accent">
+                  <i data-lucide="shield-check" aria-hidden="true"></i>
+                </div>
+                <div class="glass-copy">
+                  <strong>Calidad Certificada</strong>
+                  <span>Cadena de frío e inocuidad ISO</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. INFINITE MARQUEE (FRANJA ANIMADA CSS PURO)
+         ========================================================= -->
+    <section class="marquee-section" aria-label="Líneas y valores de PIL Andina">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span>LECHE NATURAL</span>
+          <span class="marquee-dot" aria-hidden="true">&bull;</span>
+          <span>YOGURES</span>
+          <span class="marquee-dot" aria-hidden="true">&bull;</span>
+          <span>PURA VIDA</span>
+          <span class="marquee-dot" aria-hidden="true">&bull;</span>
+          <span>CHICOLAC</span>
+          <span class="marquee-dot" aria-hidden="true">&bull;</span>
+          <span>CALIDAD BOLIVIANA</span>
+          <span class="marquee-dot" aria-hidden="true">&bull;</span>
+          <span>NUTRICIÓN FAMILIAR</span>
+          <span class="marquee-dot" aria-hidden="true">&bull;</span>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <span>LECHE NATURAL</span>
+          <span class="marquee-dot">&bull;</span>
+          <span>YOGURES</span>
+          <span class="marquee-dot">&bull;</span>
+          <span>PURA VIDA</span>
+          <span class="marquee-dot">&bull;</span>
+          <span>CHICOLAC</span>
+          <span class="marquee-dot">&bull;</span>
+          <span>CALIDAD BOLIVIANA</span>
+          <span class="marquee-dot">&bull;</span>
+          <span>NUTRICIÓN FAMILIAR</span>
+          <span class="marquee-dot">&bull;</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. CATÁLOGO EN BENTO GRID (#productos)
+         ========================================================= -->
+    <section class="section products-section" id="productos" aria-labelledby="productsTitle">
+      <div class="container">
+        <div class="section-header section-header--split">
+          <div>
+            <span class="section-kicker">Nuestro Catálogo</span>
+            <h2 class="section-title" id="productsTitle">Sabores que nutren cada etapa de tu vida</h2>
+            <p class="section-lead">
+              Desde la leche fresca del desayuno hasta yogures, bebidas lácteas y derivados elaborados con estándares internacionales.
+            </p>
+          </div>
+          <a href="#nutricion" class="btn btn-primary">
+            <span>Guía nutricional</span>
+            <i data-lucide="arrow-up-right" aria-hidden="true"></i>
+          </a>
+        </div>
+
+        <!-- Bento Grid Asimétrico de 4 columnas -->
+        <div class="bento-grid">
+          <!-- Tarjeta Grande 2x2: Leche PIL Natural y Evaporada -->
+          <article class="bento-card bento-card--featured reveal-card">
+            <div class="bento-media bento-media--full">
+              <img
+                src="img/prod-leche.jpeg"
+                alt="Leche PIL Natural y Evaporada servida en jarra de vidrio"
+                class="bento-img bento-img--leche"
+                loading="lazy"
+              />
+              <div class="bento-gradient" aria-hidden="true"></div>
+            </div>
+            <div class="bento-top">
+              <span class="bento-badge">
+                <i data-lucide="award" aria-hidden="true"></i>
+                <span>Favorito de Bolivia</span>
+              </span>
+            </div>
+            <div class="bento-content bento-content--overlay">
+              <span class="bento-category">Línea Clásica y UHT</span>
+              <h3 class="bento-title">Leche PIL Natural y Evaporada</h3>
+              <p class="bento-desc">
+                Fuente esencial de calcio, proteínas y vitaminas A y D. Disponible en presentaciones entera, descremada y deslactosada.
+              </p>
+              <a href="#nutricion" class="bento-link">
+                <span>Ver aportes nutricionales</span>
+                <i data-lucide="arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Tarjeta 2: Yogures Frutados y Griego -->
+          <article class="bento-card bento-card--split-h bento-card--wide reveal-card">
+            <div class="bento-media">
+              <img
+                src="img/prod-yogur.jpeg"
+                alt="Yogur cremoso frutado y estilo griego con frutas frescas"
+                class="bento-img bento-img--yogur"
+                loading="lazy"
+              />
+            </div>
+            <div class="bento-content bento-content--light">
+              <span class="bento-category">Probióticos y Cremosos</span>
+              <h3 class="bento-title">Yogures Frutados y Griego</h3>
+              <p class="bento-desc">
+                Textura suave con fruta natural y cultivos probióticos que cuidan tu digestión todos los días.
+              </p>
+            </div>
+          </article>
+
+          <!-- Tarjeta 3: Chicolac -->
+          <article class="bento-card bento-card--stack reveal-card">
+            <div class="bento-media">
+              <img
+                src="img/prod-chicolac.jpeg"
+                alt="Leche chocolatada Chicolac lista para disfrutar"
+                class="bento-img bento-img--chicolac"
+                loading="lazy"
+              />
+            </div>
+            <div class="bento-content bento-content--light">
+              <span class="bento-category">Energía y Sabor</span>
+              <h3 class="bento-title">Chicolac</h3>
+              <p class="bento-desc">
+                El sabor clásico a cacao que impulsa las meriendas escolares y tardes activas.
+              </p>
+            </div>
+          </article>
+
+          <!-- Tarjeta 4: Bebidas Pura Vida -->
+          <article class="bento-card bento-card--stack reveal-card">
+            <div class="bento-media">
+              <img
+                src="img/prod-puravida.jpeg"
+                alt="Bebidas refrescantes Pura Vida de frutas y soja"
+                class="bento-img bento-img--puravida"
+                loading="lazy"
+              />
+            </div>
+            <div class="bento-content bento-content--light">
+              <span class="bento-category">Frescura Diaria</span>
+              <h3 class="bento-title">Bebidas Pura Vida</h3>
+              <p class="bento-desc">
+                Néctares, jugos y bebidas a base de soja enriquecidas con vitaminas para hidratar a la familia.
+              </p>
+            </div>
+          </article>
+
+          <!-- Tarjeta 5: Mantequilla y Quesos (Horizontal panorámica sin tapar el producto) -->
+          <article class="bento-card bento-card--wide-full reveal-card">
+            <div class="bento-content bento-content--light bento-content--wide">
+              <span class="bento-category">Cocina Boliviana</span>
+              <h3 class="bento-title">Mantequilla y Quesos</h3>
+              <p class="bento-desc">
+                Mantequilla pasteurizada con y sin sal, queso edam, mozzarella y crema de leche para realzar cada receta casera.
+              </p>
+              <a href="#nutricion" class="bento-link bento-link--dark">
+                <span>Descubrir usos en el hogar</span>
+                <i data-lucide="arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+            <div class="bento-media bento-media--wide">
+              <img
+                src="img/prod-derivados.jpeg"
+                alt="Quesos madurados, queso fresco y mantequilla PIL Andina"
+                class="bento-img bento-img--derivados"
+                loading="lazy"
+              />
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. HISTORIA Y COMPROMISO (ZIGZAG LAYOUT + COUNT-UP STATS)
+         ========================================================= -->
+    <section class="section about-section" id="nosotros" aria-labelledby="aboutTitle">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Nuestra Esencia</span>
+          <h2 class="section-title" id="aboutTitle">Del campo boliviano a tu mesa con excelencia</h2>
+          <p class="section-lead">
+            Trabajamos junto a miles de familias productoras lecheras y operamos plantas modernas que garantizan frescura en cada rincón del país.
+          </p>
+        </div>
+
+        <!-- Zigzag Fila 1: Imagen izquierda / Texto derecha -->
+        <div class="zigzag-row reveal-zigzag">
+          <div class="zigzag-media">
+            <img
+              src="https://images.unsplash.com/photo-1500595046743-cd271d694d30?auto=format&fit=crop&w=1000&q=85"
+              alt="Ganado lechero pastando en verdes campos bolivianos al amanecer"
+              loading="lazy"
+            />
+            <div class="glass-card zigzag-badge">
+              <i data-lucide="sprout" aria-hidden="true"></i>
+              <span>Acopio responsable en 3 cuencas lecheras</span>
+            </div>
+          </div>
+          <div class="zigzag-content">
+            <span class="zigzag-step">01 &middot; Origen Boliviano</span>
+            <h3>Alianza directa con productores locales</h3>
+            <p>
+              Cada día recolectamos leche fresca de granjas ubicadas en Cochabamba, Santa Cruz y el altiplano de La Paz. Brindamos asistencia técnica veterinaria y control de calidad desde el ordeño para impulsar el desarrollo sostenible del agro nacional.
+            </p>
+            <ul class="feature-list">
+              <li>
+                <i data-lucide="check-circle-2" aria-hidden="true"></i>
+                <span>Recolección refrigerada diaria para preservar nutrientes</span>
+              </li>
+              <li>
+                <i data-lucide="check-circle-2" aria-hidden="true"></i>
+                <span>Capacitación continua a más de 6.000 productores lecheros</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Zigzag Fila 2: Texto izquierda / Imagen derecha -->
+        <div class="zigzag-row zigzag-row--reverse reveal-zigzag">
+          <div class="zigzag-media">
+            <img
+              src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1000&q=85"
+              alt="Control tecnológico y laboratorio de calidad en planta industrial moderna"
+              loading="lazy"
+            />
+            <div class="glass-card zigzag-badge">
+              <i data-lucide="cpu" aria-hidden="true"></i>
+              <span>Plantas automatizadas de alta inocuidad</span>
+            </div>
+          </div>
+          <div class="zigzag-content">
+            <span class="zigzag-step">02 &middot; Tecnología e Inocuidad</span>
+            <h3>Innovación industrial en nuestras plantas</h3>
+            <p>
+              Nuestras plantas en Cochabamba, Santa Cruz y La Paz integran procesos automatizados de ultrapasteurización UHT, laboratorios microbiológicos propios y logística de cadena de frío que mantiene intacto el sabor natural.
+            </p>
+            <ul class="feature-list">
+              <li>
+                <i data-lucide="check-circle-2" aria-hidden="true"></i>
+                <span>Envases asépticos reciclables sin conservantes añadidos</span>
+              </li>
+              <li>
+                <i data-lucide="check-circle-2" aria-hidden="true"></i>
+                <span>Trazabilidad completa desde la granja hasta el punto de venta</span>
+              </li>
+            </ul>
+            <div class="zigzag-action">
+              <a href="#contacto" class="btn btn-primary">
+                <span>Contáctanos</span>
+                <i data-lucide="mail" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Banda Azul PIL con Estadísticas Count-up -->
+      <div class="stats-band" id="statsBand">
+        <div class="container">
+          <div class="stats-grid">
+            <div class="stat-item">
+              <div class="stat-icon">
+                <i data-lucide="calendar-heart" aria-hidden="true"></i>
+              </div>
+              <div class="stat-number" data-target="60" data-prefix="+">+0</div>
+              <p class="stat-label">Años de historia alimentando generaciones</p>
+            </div>
+
+            <div class="stat-item">
+              <div class="stat-icon">
+                <i data-lucide="package-check" aria-hidden="true"></i>
+              </div>
+              <div class="stat-number" data-target="100" data-prefix="+">+0</div>
+              <p class="stat-label">Productos lácteos, bebidas y alimentos</p>
+            </div>
+
+            <div class="stat-item">
+              <div class="stat-icon">
+                <i data-lucide="map-pin" aria-hidden="true"></i>
+              </div>
+              <div class="stat-number" data-target="9" data-prefix="">0</div>
+              <p class="stat-label">Departamentos de Bolivia con distribución directa</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         6. NUTRICIÓN Y FAMILIAS (TABS INTERACTIVAS + FAQ ACCORDION)
+         ========================================================= -->
+    <section class="section nutrition-section" id="nutricion" aria-labelledby="nutritionTitle">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Bienestar Diario</span>
+          <h2 class="section-title" id="nutritionTitle">Nutrición pensada para cada integrante del hogar</h2>
+          <p class="section-lead">
+            Descubre nuestras recomendaciones equilibradas y los productos PIL ideales según la edad y el ritmo diario de tu familia.
+          </p>
+        </div>
+
+        <!-- Tabs Interactivas con Indicador Deslizante -->
+        <div class="tabs-wrapper">
+          <div class="tabs-nav" role="tablist" aria-label="Recomendaciones nutricionales por público">
+            <button
+              type="button"
+              class="tab-btn is-active"
+              role="tab"
+              id="tab-ninos"
+              aria-selected="true"
+              aria-controls="panel-ninos"
+              data-tab="ninos"
+            >
+              <i data-lucide="smile" aria-hidden="true"></i>
+              <span>Para Niños</span>
+            </button>
+            <button
+              type="button"
+              class="tab-btn"
+              role="tab"
+              id="tab-jovenes"
+              aria-selected="false"
+              aria-controls="panel-jovenes"
+              data-tab="jovenes"
+            >
+              <i data-lucide="zap" aria-hidden="true"></i>
+              <span>Para Jóvenes</span>
+            </button>
+            <button
+              type="button"
+              class="tab-btn"
+              role="tab"
+              id="tab-hogar"
+              aria-selected="false"
+              aria-controls="panel-hogar"
+              data-tab="hogar"
+            >
+              <i data-lucide="home" aria-hidden="true"></i>
+              <span>Para el Hogar</span>
+            </button>
+            <span class="tabs-indicator" id="tabsIndicator" aria-hidden="true"></span>
+          </div>
+
+          <div class="tabs-panels">
+            <!-- Panel 1: Para Niños -->
+            <div
+              class="tab-panel is-active"
+              role="tabpanel"
+              id="panel-ninos"
+              aria-labelledby="tab-ninos"
+            >
+              <div class="tab-card">
+                <div class="tab-info">
+                  <span class="tab-tag">Crecimiento y Desarrollo</span>
+                  <h3>Huesos fuertes y energía para aprender</h3>
+                  <p>
+                    Durante la infancia, 2 a 3 porciones diarias de lácteos aportan el calcio, zinc y vitamina D necesarios para un crecimiento saludable y una buena concentración escolar.
+                  </p>
+                  <div class="suggested-products">
+                    <div class="product-pill">
+                      <i data-lucide="check" aria-hidden="true"></i>
+                      <span>Leche PIL Entera UHT con Vitaminas A y D</span>
+                    </div>
+                    <div class="product-pill">
+                      <i data-lucide="check" aria-hidden="true"></i>
+                      <span>Chicolac en cajita para la lonchera</span>
+                    </div>
+                    <div class="product-pill">
+                      <i data-lucide="check" aria-hidden="true"></i>
+                      <span>Yogur Bebible Frutado con probióticos</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="tab-visual">
+                  <img
+                    src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=800&q=85"
+                    alt="Niña sonriendo disfrutando una alimentación saludable"
+                    loading="lazy"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <!-- Panel 2: Para Jóvenes -->
+            <div
+              class="tab-panel"
+              role="tabpanel"
+              id="panel-jovenes"
+              aria-labelledby="tab-jovenes"
+              hidden
+            >
+              <div class="tab-card">
+                <div class="tab-info">
+                  <span class="tab-tag">Rendimiento y Vitalidad</span>
+                  <h3>Proteína de alto valor para días intensos</h3>
+                  <p>
+                    Estudio, deporte y metas diarias exigen alimentos prácticos y nutritivos. Los lácteos altos en proteína favorecen la recuperación muscular y brindan saciedad prolongada.
+                  </p>
+                  <div class="suggested-products">
+                    <div class="product-pill">
+                      <i data-lucide="check" aria-hidden="true"></i>
+                      <span>Yogur Griego PIL alto en proteína</span>
+                    </div>
+                    <div class="product-pill">
+                      <i data-lucide="check" aria-hidden="true"></i>
+                      <span>Leche PIL Descremada o Deslactosada</span>
+                    </div>
+                    <div class="product-pill">
+                      <i data-lucide="check" aria-hidden="true"></i>
+                      <span>Bebidas Pura Vida para hidratación ligera</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="tab-visual">
+                  <img
+                    src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=800&q=85"
+                    alt="Jóvenes activos entrenando con energía y buena nutrición"
+                    loading="lazy"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <!-- Panel 3: Para el Hogar -->
+            <div
+              class="tab-panel"
+              role="tabpanel"
+              id="panel-hogar"
+              aria-labelledby="tab-hogar"
+              hidden
+            >
+              <div class="tab-card">
+                <div class="tab-info">
+                  <span class="tab-tag">Mesa Compartida</span>
+                  <h3>Versatilidad para desayunos y recetas familiares</h3>
+                  <p>
+                    Desde un café con leche evaporada hasta postres y cenas caseras, nuestros formatos familiares ofrecen rendimiento, frescura garantizada y opciones suaves para cada estómago.
+                  </p>
+                  <div class="suggested-products">
+                    <div class="product-pill">
+                      <i data-lucide="check" aria-hidden="true"></i>
+                      <span>Leche Evaporada PIL y Crema de Leche</span>
+                    </div>
+                    <div class="product-pill">
+                      <i data-lucide="check" aria-hidden="true"></i>
+                      <span>Mantequilla pasteurizada y Queso Edam</span>
+                    </div>
+                    <div class="product-pill">
+                      <i data-lucide="check" aria-hidden="true"></i>
+                      <span>Línea PIL Deslactosada para digestión ligera</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="tab-visual">
+                  <img
+                    src="https://images.unsplash.com/photo-1511690743698-d9d85f2fbf38?auto=format&fit=crop&w=800&q=85"
+                    alt="Mesa familiar con desayuno completo y alimentos frescos"
+                    loading="lazy"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ Accordion (4 preguntas, solo 1 abierta a la vez) -->
+        <div class="faq-block">
+          <div class="faq-header">
+            <span class="section-kicker">Preguntas Frecuentes</span>
+            <h3>Resolvemos tus dudas sobre nuestros productos</h3>
+          </div>
+
+          <div class="accordion" id="faqAccordion">
+            <div class="accordion-item is-open">
+              <button
+                type="button"
+                class="accordion-trigger"
+                aria-expanded="true"
+                aria-controls="faq-panel-1"
+                id="faq-trigger-1"
+              >
+                <span>¿Cómo debo conservar la leche UHT una vez abierta?</span>
+                <span class="accordion-icon" aria-hidden="true">
+                  <i data-lucide="plus"></i>
+                </span>
+              </button>
+              <div class="accordion-panel" id="faq-panel-1" role="region" aria-labelledby="faq-trigger-1">
+                <div class="accordion-body">
+                  <p>
+                    Antes de abrirse, la leche PIL UHT puede mantenerse en un lugar fresco y seco a temperatura ambiente gracias a su envase aséptico. Una vez abierta, debe refrigerarse entre 2 &deg;C y 6 &deg;C y consumirse dentro de los 3 a 4 días siguientes.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button
+                type="button"
+                class="accordion-trigger"
+                aria-expanded="false"
+                aria-controls="faq-panel-2"
+                id="faq-trigger-2"
+              >
+                <span>¿Cuentan con opciones sin lactosa para personas con intolerancia?</span>
+                <span class="accordion-icon" aria-hidden="true">
+                  <i data-lucide="plus"></i>
+                </span>
+              </button>
+              <div class="accordion-panel" id="faq-panel-2" role="region" aria-labelledby="faq-trigger-2">
+                <div class="accordion-body">
+                  <p>
+                    Sí. Nuestra línea PIL Deslactosada incluye leche fluida UHT, leche evaporada y yogures donde la lactosa se ha desdoblado en azúcares más simples, facilitando la digestión sin perder el calcio ni las proteínas naturales de la leche.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button
+                type="button"
+                class="accordion-trigger"
+                aria-expanded="false"
+                aria-controls="faq-panel-3"
+                id="faq-trigger-3"
+              >
+                <span>¿En qué ciudades y departamentos distribuye PIL Andina?</span>
+                <span class="accordion-icon" aria-hidden="true">
+                  <i data-lucide="plus"></i>
+                </span>
+              </button>
+              <div class="accordion-panel" id="faq-panel-3" role="region" aria-labelledby="faq-trigger-3">
+                <div class="accordion-body">
+                  <p>
+                    Llegamos a los 9 departamentos de Bolivia a través de centros de distribución propios, supermercados, agencias PIL Express y tiendas de barrio, garantizando abastecimiento constante tanto en ciudades capitales como en provincias.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button
+                type="button"
+                class="accordion-trigger"
+                aria-expanded="false"
+                aria-controls="faq-panel-4"
+                id="faq-trigger-4"
+              >
+                <span>¿Los yogures y bebidas PIL requieren refrigeración permanente?</span>
+                <span class="accordion-icon" aria-hidden="true">
+                  <i data-lucide="plus"></i>
+                </span>
+              </button>
+              <div class="accordion-panel" id="faq-panel-4" role="region" aria-labelledby="faq-trigger-4">
+                <div class="accordion-body">
+                  <p>
+                    Los yogures frutados, griegos, mantequillas y quesos deben mantenerse refrigerados de forma continua entre 2 &deg;C y 8 &deg;C para conservar sus cultivos probióticos vivos y textura fresca. Las bebidas UHT Pura Vida y Chicolac se refrigeran una vez abiertas.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       7. FAT FOOTER Y CONTACTO (#contacto)
+       ========================================================= -->
+  <footer class="site-footer" id="contacto" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Columna 1: Marca y descripción -->
+        <div class="footer-col footer-brand">
+          <a href="#inicio" class="brand-logo brand-logo--light" aria-label="PIL Andina Bolivia - Inicio">
+            <img
+              src="img/logo-pil.png"
+              alt="Logo PIL Andina"
+              class="brand-mark brand-mark--img"
+              width="42"
+              height="42"
+            />
+            <div class="brand-text">
+              <span class="brand-name">PIL <strong>Andina</strong></span>
+              <span class="brand-tagline">Bolivia</span>
+            </div>
+          </a>
+          <p class="footer-desc">
+            Más de seis décadas produciendo alimentos nutritivos y lácteos confiables que acompañan el crecimiento de las familias bolivianas.
+          </p>
+        </div>
+
+        <!-- Columna 2: Enlaces rápidos -->
+        <div class="footer-col">
+          <h4 class="footer-heading">Enlaces rápidos</h4>
+          <ul class="footer-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#productos">Productos</a></li>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#nutricion">Nutrición</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+          <a href="#inicio" class="back-to-top">
+            <i data-lucide="arrow-up" aria-hidden="true"></i>
+            <span>Volver arriba</span>
+          </a>
+        </div>
+
+        <!-- Columna 3: Atención al consumidor en Bolivia -->
+        <div class="footer-col">
+          <h4 class="footer-heading">Atención al consumidor</h4>
+          <ul class="contact-list">
+            <li>
+              <i data-lucide="map-pin" aria-hidden="true"></i>
+              <span><strong>Cochabamba:</strong> Av. Blanco Galindo Km 10.5</span>
+            </li>
+            <li>
+              <i data-lucide="map-pin" aria-hidden="true"></i>
+              <span><strong>Santa Cruz:</strong> Carretera al Norte Km 27.5</span>
+            </li>
+            <li>
+              <i data-lucide="map-pin" aria-hidden="true"></i>
+              <span><strong>La Paz:</strong> Av. Juan Pablo II, El Alto</span>
+            </li>
+            <li>
+              <i data-lucide="phone" aria-hidden="true"></i>
+              <span>Línea gratuita: 800-10-2025</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="currentYear">2026</span> PIL Andina S.A. &mdash; Bolivia. Todos los derechos reservados.</p>
+        <p class="footer-legal">Sitio informativo diseñado para familias y consumidores en Bolivia.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- CDNs: GSAP 3 + ScrollTrigger + Lucide Icons -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js" defer></script>
+
+  <!-- Lógica principal e interacciones -->
+  <script src="js/main.js" defer></script>
+</body>
+</html>
